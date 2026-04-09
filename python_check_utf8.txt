@@ -1,0 +1,5 @@
+﻿ -V:3.14 *        Python 3.14 (64-bit)
+ -V:3.13          Python 3.13 (Store)
+ -V:3.10          Python 3.10 (64-bit)
+C:\Users\ombhu\AppData\Local\Programs\Python\Python310\python.exe
+C:\Users\ombhu\AppData\Local\Microsoft\WindowsApps\python.exe
